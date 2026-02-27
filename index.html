@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Adore Real Tech – Exclusive 4 BHK Residences</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Exclusive 4 BHK luxury residences by Adore Real Tech for elite families from South Delhi, Gurgaon & Faridabad.">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== HERO CAROUSEL ===== */
+.hero {
+  position: relative;
+  height:90VH;
+  overflow: hidden;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.hero-slide.active {
+  opacity: 1;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  max-width: 720px;
+  animation: fadeUp 1.3s ease forwards;
+}
+
+.brand {
+  letter-spacing: 4px;
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #caa65a, #e2c77b);
+  color: #111;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(202,166,90,0.4);
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 90px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 50px;
+}
+
+/* ===== FEATURES ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.feature-box {
+  background: #fff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transform: translateY(40px);
+  opacity: 0;
+  transition: 0.6s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-10px);
+}
+
+.feature-box h3 {
+  color: #caa65a;
+}
+
+/* ===== LOCATION STRIP ===== */
+.location {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* ===== AMENITIES ===== */
+.amenities {
+  columns: 2;
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s ease;
+}
+
+/* ===== CTA ===== */
+.cta {
+  background: linear-gradient(135deg, #0f2027, #203a43);
+  color: #fff;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s ease;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #f2f2f2;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 32px;
+  line-height: 60px;
+  text-align: center;
+  z-index: 999;
+  animation: pulse 2s infinite;
+  text-decoration: none;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37,211,102,.7); }
+  70% { box-shadow: 0 0 0 20px rgba(37,211,102,0); }
+  100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:768px){
+  .hero h1 { font-size: 34px; }
+  .amenities { columns: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HERO CAROUSEL ===== -->
+<section class="hero">
+  <div class="hero-slide active" style="background-image:url('https://www.adorerealtech.com/admin/uploads/banners/427741927.jpeg')"></div>
+  <div class="hero-slide" style="background-image:url('https://www.adorerealtech.com/admin/uploads/banners/6432544.jpeg')"></div>
+  <div class="hero-slide" style="background-image:url('https://www.adorerealtech.com/admin/uploads/banners/427741927.jpeg')"></div>
+
+  <div class="container hero-content">
+    <div class="brand">ADORE REAL TECH</div>
+    <h1>Exclusive 4 BHK Luxury Residences</h1>
+    <p>Premium homes crafted for families from South Delhi, Gurgaon & Faridabad</p>
+    <a href="#contact" class="btn">Book a Private Site Visit</a>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section>
+  <div class="container">
+    <h2 class="section-title">Experience Elevated Living</h2>
+    <div class="features">
+      <div class="feature-box reveal">
+        <h3>Spacious 4 BHK Homes</h3>
+        Large layouts with natural light & ventilation
+      </div>
+      <div class="feature-box reveal">
+        <h3>Low-Density Community</h3>
+        Privacy, greenery & open spaces
+      </div>
+      <div class="feature-box reveal">
+        <h3>Luxury Lifestyle</h3>
+        Premium amenities curated for modern living
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCATION ===== -->
+<section class="location">
+  South Delhi • Gurgaon • Faridabad • NH-48 • Schools • Hospitals
+</section>
+
+<!-- ===== AMENITIES ===== -->
+<section>
+  <div class="container">
+    <h2 class="section-title">World-Class Amenities</h2>
+    <div class="amenities reveal">
+      ✔ Grand Clubhouse<br>
+      ✔ Infinity Swimming Pool<br>
+      ✔ Fully Equipped Gym<br>
+      ✔ Spa & Wellness Centre<br>
+      ✔ Banquet & Party Hall<br>
+      ✔ Landscaped Greens
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta reveal" id="contact">
+  <h2>Limited Residences. Premium Ownership.</h2>
+  <p>Get pricing & brochure directly from Adore Real Tech</p>
+  <a href="https://forms.gle/YOUR_GOOGLE_FORM_LINK" target="_blank" class="btn">
+    Get Pricing & Brochure
+  </a>
+</section>
+
+<footer>
+  © 2026 Adore Real Tech | RERA Disclaimer Applicable
+</footer>
+
+<a href="https://wa.me/919999999999" class="whatsapp-float" target="_blank">💬</a>
+
+<script>
+/* ===== HERO SLIDER ===== */
+let slides = document.querySelectorAll('.hero-slide');
+let index = 0;
+
+setInterval(() => {
+  slides[index].classList.remove('active');
+  index = (index + 1) % slides.length;
+  slides[index].classList.add('active');
+}, 5000);
+
+/* ===== SCROLL REVEAL ===== */
+const reveals = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = 1;
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.2 });
+
+reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
